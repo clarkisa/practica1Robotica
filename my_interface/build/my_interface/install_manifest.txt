@@ -1,0 +1,15 @@
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/ament_index/resource_index/package_run_dependencies/my_interface
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/ament_index/resource_index/parent_prefix_path/my_interface
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/environment/ament_prefix_path.sh
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/environment/ament_prefix_path.dsv
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/environment/path.sh
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/environment/path.dsv
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/local_setup.bash
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/local_setup.sh
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/local_setup.zsh
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/local_setup.dsv
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/package.dsv
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/ament_index/resource_index/packages/my_interface
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/cmake/my_interfaceConfig.cmake
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/cmake/my_interfaceConfig-version.cmake
+/home/giovani/first_ws/src/my_interface/install/my_interface/share/my_interface/package.xml

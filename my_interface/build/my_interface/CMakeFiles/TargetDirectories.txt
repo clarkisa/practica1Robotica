@@ -1,0 +1,9 @@
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/uninstall.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/my_interface_uninstall.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/test.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/edit_cache.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/rebuild_cache.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/list_install_components.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/install.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/install/local.dir
+/home/giovani/first_ws/src/my_interface/build/my_interface/CMakeFiles/install/strip.dir
